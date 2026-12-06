@@ -1,10 +1,16 @@
 # Hi, I'm Nahuel ⚡
 
-I've been an electrician for 20 years. For the last 6, I've worked in wind turbine maintenance across Europe, specializing in high voltage, both onshore and offshore.
+Electrician for over 20 years. For the last 6, I've worked in wind turbine maintenance across Europe, specializing in high voltage, both onshore and offshore.
 
-I've always been curious about how the different parts of the energy world work, why they fail and how they could work better. When I qualified as an electrician in 2006, it was hard to imagine technology evolving the way it has. That's why I'm learning data analysis and development every day, building real projects around electrical energy and the possibilities new technologies offer to improve it.
+Now I'm building the bridge from the field to the control room: **SCADA, industrial networks and data analysis for wind and solar plants.**
 
-I don't consider myself an expert in anything, but I am curious and persistent. I like coming up with ideas, testing them and seeing if they work. And I believe technology makes sense when it helps people live a little better.
+I know my trade from years of hands-on work in the field, and I'm curious and persistent. I like coming up with ideas, testing them and seeing if they work.
+
+## Currently learning
+
+- SCADA & monitoring for renewables (ICTESS course)
+- Industrial networking (Cisco Networking Academy, Networking Basics ✔)
+- Next: industrial protocols (Modbus, IEC 61850, IEC 60870-5-104) in a home lab
 
 ## Projects
 
@@ -15,4 +21,4 @@ I don't consider myself an expert in anything, but I am curious and persistent. 
 
 ## Tools
 
-Python · SQL · BigQuery · PostgreSQL · Looker Studio · Jupyter
+Python · SQL · BigQuery · PostgreSQL · Looker Studio · Jupyter · Cisco Packet Tracer
